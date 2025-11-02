@@ -1,0 +1,18 @@
+export/hl/bin/assets/data/data-goes-here.txt
+export/hl/bin/assets/data/KICK BACK.ogg
+export/hl/bin/assets/data/KICK BACK.sm
+export/hl/bin/assets/data/nyaw.json
+export/hl/bin/assets/data/nyaw.ogg
+export/hl/bin/assets/images/arrows.png
+export/hl/bin/assets/images/arrows.xml
+export/hl/bin/assets/images/images-go-here.txt
+export/hl/bin/assets/music/music-goes-here.txt
+export/hl/bin/assets/music/smash_any_button.ogg
+export/hl/bin/assets/sounds/sounds-go-here.txt
+export/hl/bin/flixel/sounds/beep.ogg
+export/hl/bin/flixel/sounds/flixel.ogg
+export/hl/bin/flixel/fonts/nokiafc22.ttf
+export/hl/bin/flixel/fonts/monsterrat.ttf
+export/hl/bin/flixel/images/ui/button.png
+export/hl/bin/flixel/images/logo/default.png
+export/hl/bin/manifest/default.json
